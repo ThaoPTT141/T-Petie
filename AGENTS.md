@@ -43,7 +43,7 @@ Dự án được xây dựng bám sát lộ trình 6 giai đoạn:
 
 ## 3. Bản Đồ Thư Mục Dự Án (Project Structure Map)
 
-- `.agents/`: Rules và Skills cho AI Agent.
+- `system-agents/`: Rules và Skills cho AI Agent.
 - `docs/`: Đặc tả yêu cầu, Personas, Customer Journey, Design Tokens, Funnel Analytics Spec.
 - `src/app/`: Next.js App Router Pages.
 - `src/components/`: UI Components tái sử dụng.

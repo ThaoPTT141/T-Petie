@@ -48,7 +48,7 @@ Truy cập [http://localhost:3000](http://localhost:3000) trên trình duyệt h
 ## 📁 Cấu Trúc Dự Án
 
 ```text
-├── .agents/              # AI Agent Rules & Skills (Antigravity IDE)
+├── system-agents/        # AI Agent Rules & Skills (Antigravity IDE)
 ├── docs/                 # Bộ tài liệu đặc tả nghiệp vụ & Roadmap 6 tuần
 ├── public/               # Thư mục chứa hình ảnh & static assets
 ├── src/
