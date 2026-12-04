@@ -1,7 +1,5 @@
 # 08. Kiến Trúc Hệ Thống Production — T'Petie (`www.tpetie.store`)
 
-> Tài liệu tổng hợp kiến trúc vận hành thực tế của hệ thống web thương mại điện tử T'Petie (đối chiếu từ repo vận hành [`MinhToanSBO4/T-Petie`](https://github.com/MinhToanSBO4/T-Petie)).
-
 ---
 
 ## 1. Mô hình Runtime & Cấu trúc lớp
@@ -75,3 +73,4 @@ PENDING ──► CONFIRMED ──► PROCESSING ──► SHIPPING ──► CO
 - Rate limit lưu trong database (`rate_limit_counters`) áp dụng cho đăng nhập, đăng ký, báo giá, thanh toán, tra cứu đơn và đánh giá.
 - Mật khẩu khách yêu cầu 12–128 ký tự (admin 16–128 ký tự).
 - Thiết lập các HTTP Security Headers: `Content-Security-Policy`, `HSTS`, `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Referrer-Policy` nghiêm ngặt.
+
