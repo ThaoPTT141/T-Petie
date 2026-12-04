@@ -1,5 +1,7 @@
 # 🌸 T'Petie — Thời Trang Trẻ Em Cao Cấp (Mobile-First E-Commerce)
 
+🌐 **Website chính thức:** https://www.tpetie.store/
+
 > Website thời trang trẻ em mang phong cách **"Ngọt ngào, trong trẻo"**, định hướng trải nghiệm mua sắm tối ưu trên điện thoại cho các Mẹ Bỉm Sữa. Dự án phục vụ môn học với trọng tâm là **Đo lường & Phân tích hành vi người dùng (GA4, GTM, Microsoft Clarity Heatmap)**.
 
 ---
